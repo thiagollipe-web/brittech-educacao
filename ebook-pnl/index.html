@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="light" />
     <link rel="icon" href="data:," />
     <title>PNL na Sala de Aula — Ebook grátis | Brittech Educação</title>
-    <meta name="description" content="Ebook grátis para professores: PNL na Sala de Aula — como criar conexão, prender a atenção e falar de um jeito que o aluno realmente escuta. 15 páginas, PDF, sem cadastro." />
+    <meta name="description" content="Ebook grátis para professores: PNL na Sala de Aula — como criar conexão, prender a atenção e falar de um jeito que o aluno realmente escuta. 15 páginas, PDF, receba por e-mail." />
     <link rel="canonical" href="https://thiagollipe-web.github.io/brittech-educacao/ebook-pnl/" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
@@ -232,7 +232,7 @@
         <span>Guia gratuito para professores</span>
         <span>15 páginas</span>
         <span>PDF</span>
-        <span>Sem cadastro</span>
+        <span>Grátis por e-mail</span>
       </div>
       <div class="hero-grid">
         <div>
@@ -314,11 +314,12 @@
     <section class="sec dl-band">
       <div class="dl-grid">
         <div>
-          <h2>Baixe agora, é grátis</h2>
-          <p>Sem cadastro, sem e-mail. O PDF abre direto no navegador ou no celular — leia hoje e aplique na próxima aula.</p>
+          <h2>Receba o ebook grátis no seu e-mail</h2>
+          <p>Deixe seu nome e e-mail e receba o link do PDF — 15 páginas, para ler hoje e aplicar na próxima aula. Sem spam, cancele quando quiser.</p>
         </div>
-        <a class="btn btn-lime btn-big" href="pnl-na-sala-de-aula.pdf" download>Baixar o ebook grátis (PDF)</a>
+        <a class="btn btn-lime btn-big" href="https://forms.gle/BdiEUdJ6RLSonPf76" target="_blank" rel="noopener">Receber o ebook grátis</a>
       </div>
+      <p class="dl-note">Ao enviar, você concorda em receber o ebook e, de vez em quando, materiais gratuitos da Brittech Educação. Seus dados não são vendidos nem compartilhados.</p>
     </section>
 
     <section class="sec invite">
@@ -481,7 +482,7 @@
       return;
     }
     if (href.indexOf('pnl-na-sala-de-aula.pdf') !== -1) {
-      brittechEvent('generate_lead', { 'method': 'download_direto', 'content_name': 'ebook_pnl_na_sala_de_aula' });
+      brittechEvent('generate_lead', { 'method': 'form_email', 'content_name': 'ebook_pnl_na_sala_de_aula' });
       return;
     }
     if (el.getAttribute('data-aba') === 'planos') {
